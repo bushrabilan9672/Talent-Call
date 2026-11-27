@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply | TalentCall</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="../index.html" class="logo">💼 TalentCall</a>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="opportunities.html">Opportunities</a></li>
+            <li><a href="smart-match.html">Smart Match</a></li>
+            <li><a href="organisations.html">For Organisations</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="card" style="max-width: 600px; margin: 2rem auto;">
+            <h1 style="color: var(--primary); margin-bottom: 1rem;">Submit Application</h1>
+            <p style="margin-bottom: 2rem; color: #64748b;">Applying for: <strong>Frontend Web Dev Sprint</strong> at BrightWeb Agency.</p>
+            
+            <form onsubmit="event.preventDefault(); alert('Application submitted successfully! The employer will contact you soon.'); window.location.href='opportunities.html';">
+                <label>Full Name</label>
+                <input type="text" placeholder="e.g. Amir Haddad" required>
+                
+                <label>Email Address</label>
+                <input type="email" placeholder="amir@example.com" required>
+                
+                <label>Link to Portfolio / GitHub (Optional)</label>
+                <input type="url" placeholder="https://github.com/yourusername">
+                
+                <label>Why are you a good fit for this project?</label>
+                <textarea rows="4" placeholder="I have 5 years of experience building React applications..." required></textarea>
+                
+                <button type="submit" class="btn" style="width: 100%;">Submit Application</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TalentCall. Aligned with UN SDGs 8, 10, 17.</p>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+:root {
+    --primary: #0f172a;
+    --accent: #0ea5e9;
+    --bg: #f8fafc;
+    --text: #334155;
+    --success: #10b981;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', system-ui, sans-serif; }
+body { background-color: var(--bg); color: var(--text); display: flex; flex-direction: column; min-height: 100vh; }
+main { flex: 1; }
+
+/* Navigation */
+nav { background-color: var(--primary); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+nav .logo { color: white; font-size: 1.5rem; font-weight: bold; text-decoration: none; display: flex; align-items: center; gap: 10px;}
+nav ul { display: flex; list-style: none; gap: 1.5rem; }
+nav a { color: #cbd5e1; text-decoration: none; font-size: 0.9rem; transition: 0.2s; }
+nav a:hover, nav a.active { color: white; }
+
+/* Layout */
+.container { max-width: 1200px; margin: 3rem auto; padding: 0 2rem; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+
+/* NEW HERO SECTION WITH IMAGE */
+.hero {
+    /* Uses a professional office/team image with a dark blue overlay */
+    background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(14, 165, 233, 0.6)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    padding: 8rem 2rem;
+    text-align: center;
+    color: white;
+}
+.hero h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+.hero p { font-size: 1.2rem; max-width: 700px; margin: 0 auto 2rem auto; line-height: 1.6; }
+
+/* UI Elements */
+.card { background: white; padding: 1.5rem; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); transition: transform 0.2s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+.tag { background: #e0f2fe; color: var(--accent); padding: 0.2rem 0.6rem; border-radius: 99px; font-size: 0.8rem; font-weight: 600; display: inline-block; margin-right: 0.5rem; }
+.btn { background: var(--accent); color: white; border: none; padding: 0.75rem 1.5rem; border-radius: 6px; cursor: pointer; font-weight: bold; text-decoration: none; display: inline-block; text-align: center; }
+.btn:hover { background: #0284c7; }
+.btn-success { background: var(--success); }
+.btn-outline { background: transparent; border: 2px solid white; color: white; }
+.btn-outline:hover { background: white; color: var(--primary); }
+
+/* Forms & Inputs */
+input, textarea { width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 6px; margin-bottom: 1rem; font-family: inherit; }
+
+/* NEW MEGA FOOTER */
+footer { background: var(--primary); color: #94a3b8; padding: 4rem 2rem 1rem 2rem; margin-top: auto; }
+.footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2rem; }
+.footer-col h4 { color: white; margin-bottom: 1rem; font-size: 1.1rem; }
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 0.5rem; }
+.footer-col a { color: #94a3b8; text-decoration: none; transition: 0.2s; }
+.footer-col a:hover { color: white; }
+.footer-bottom { text-align: center; border-top: 1px solid #334155; padding-top: 1.5rem; margin-top: 3rem; font-size: 0.9rem; }
